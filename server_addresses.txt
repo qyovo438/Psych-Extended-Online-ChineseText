@@ -1,1 +1,1 @@
-wss://psychcn.online,wss://psychcn.online
+ws://47.111.93.21:24060,ws://47.111.93.21:24060
